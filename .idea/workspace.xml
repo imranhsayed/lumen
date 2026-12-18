@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="849c3a11-2016-47a8-8a10-d680618786d3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,7 +82,7 @@
       <option name="presentableId" value="Default" />
       <updated>1797554527073</updated>
       <workItem from="1797554528205" duration="2614000" />
-      <workItem from="1797629896313" duration="778000" />
+      <workItem from="1797629896313" duration="934000" />
     </task>
     <servers />
   </component>
